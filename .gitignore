@@ -1,0 +1,18 @@
+# Dossier des données PostgreSQL 
+pgdata/
+
+# Fichiers d'environnement 
+.env
+.env.*
+
+# Fichiers de système 
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Fichiers de backup de base de données 
+*.backup
+*.sql.gz
